@@ -1,0 +1,17 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Servidor
+servidor/oscar.db
+servidor/node_modules/
+*.log
+
+# Material da disciplina
+*.pdf

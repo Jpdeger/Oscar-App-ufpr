@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.ufpr.oscarapp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "br.ufpr.oscarapp"
+        minSdk 29
+        targetSdk 29
+        versionCode 1
+        versionName "1.0"
+
+        // Endereço do Sistema Central. 10.0.2.2 = "localhost" do PC visto pelo emulador.
+        // Em celular físico, troque pelo IP do PC na rede (ex.: http://192.168.0.10:3000).
+        buildConfigField "String", "API_BASE", "\"http://10.0.2.2:3000\""
+        // Servidor da Academia com as listas de filmes e diretores.
+        buildConfigField "String", "CATALOGO_BASE", "\"http://200.236.3.97\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+}

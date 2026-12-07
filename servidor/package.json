@@ -1,0 +1,11 @@
+{
+  "name": "oscar-sistema-central",
+  "version": "1.0.0",
+  "description": "Web services RESTful do Oscar App",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node -e \"require('fs').rmSync('oscar.db',{force:true})\""
+  }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estatueta do Oscar desenhada em vetor, embutida no app (sem buscar da internet). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="240dp"
+    android:viewportWidth="60"
+    android:viewportHeight="120">
+    <!-- cabeça -->
+    <path android:fillColor="#E0B934" android:pathData="M30,4 a6,6 0 1,1 -0.01,0 z" />
+    <!-- corpo com braços cruzados -->
+    <path android:fillColor="#D4AF37"
+        android:pathData="M24,17 L36,17 Q40,19 39,28 L38,40 Q37,48 35,56 L34,72 Q33,80 33,86 L27,86 Q27,80 26,72 L25,56 Q23,48 22,40 L21,28 Q20,19 24,17 z" />
+    <!-- espada -->
+    <path android:fillColor="#B8922A" android:pathData="M29,28 L31,28 L31,86 L29,86 z" />
+    <path android:fillColor="#F2D46B" android:pathData="M22,34 Q30,30 38,34 L38,37 Q30,33 22,37 z" />
+    <!-- brilho -->
+    <path android:fillColor="#F6E08A" android:pathData="M25,20 Q23,30 25,44 L26,44 Q25,30 27,20 z" />
+    <!-- carretel / base -->
+    <path android:fillColor="#B8922A" android:pathData="M22,86 L38,86 L40,92 L20,92 z" />
+    <path android:fillColor="#D4AF37" android:pathData="M18,92 L42,92 L42,98 L18,98 z" />
+    <path android:fillColor="#2A2A2A" android:pathData="M12,98 L48,98 L50,116 L10,116 z" />
+    <path android:fillColor="#C9A227" android:pathData="M10,113 L50,113 L50,116 L10,116 z" />
+</vector>

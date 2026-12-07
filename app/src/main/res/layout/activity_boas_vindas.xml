@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvOla"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/texto"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/ivTrofeu"
+            android:layout_width="110dp"
+            android:layout_height="220dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="@string/trofeu_desc"
+            android:src="@drawable/trofeu" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/seu_token"
+            android:textColor="@color/texto_sec" />
+
+        <!-- Campo de texto (somente leitura) exibindo o token gerado pelo servidor -->
+        <EditText
+            android:id="@+id/etToken"
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:focusable="false"
+            android:gravity="center"
+            android:importantForAutofill="no"
+            android:inputType="none"
+            android:textColor="@color/ouro"
+            android:textIsSelectable="true"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:textColor="@color/texto_sec" />
+
+        <Button
+            android:id="@+id/btnFilme"
+            style="@style/Oscar.Botao"
+            android:layout_marginTop="20dp"
+            android:text="@string/votar_filme" />
+
+        <Button
+            android:id="@+id/btnDiretor"
+            style="@style/Oscar.Botao"
+            android:text="@string/votar_diretor" />
+
+        <Button
+            android:id="@+id/btnConfirmar"
+            style="@style/Oscar.Botao"
+            android:text="@string/confirmar_voto" />
+
+        <Button
+            android:id="@+id/btnSair"
+            style="@style/Oscar.BotaoContorno"
+            android:text="@string/sair"
+            android:textColor="@color/ouro" />
+    </LinearLayout>
+</ScrollView>

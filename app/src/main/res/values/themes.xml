@@ -1,0 +1,48 @@
+<resources>
+    <color name="ouro">#C9A227</color>
+    <color name="ouro_escuro">#8C6D12</color>
+    <color name="fundo">#141414</color>
+    <color name="cartao">#1F1F1F</color>
+    <color name="texto">#F5F1E6</color>
+    <color name="texto_sec">#B8B0A0</color>
+    <color name="erro">#FF6B6B</color>
+
+    <style name="Theme.Oscar" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/ouro</item>
+        <item name="colorPrimaryVariant">@color/ouro_escuro</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSecondary">@color/ouro</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_sec</item>
+        <item name="colorControlNormal">@color/texto_sec</item>
+        <item name="colorControlActivated">@color/ouro</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="actionBarStyle">@style/Oscar.ActionBar</item>
+    </style>
+
+    <style name="Oscar.ActionBar" parent="Widget.MaterialComponents.ActionBar.Solid">
+        <item name="background">#000000</item>
+        <item name="titleTextStyle">@style/Oscar.ActionBarTitle</item>
+    </style>
+    <style name="Oscar.ActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/ouro</item>
+    </style>
+
+    <style name="Oscar.Botao" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="Oscar.BotaoContorno" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="strokeColor">@color/ouro</item>
+    </style>
+</resources>
