@@ -23,7 +23,7 @@
     </style>
 
     <style name="Oscar.ActionBar" parent="Widget.MaterialComponents.ActionBar.Solid">
-        <item name="background">#000000</item>
+        <item name="background">@android:color/black</item>
         <item name="titleTextStyle">@style/Oscar.ActionBarTitle</item>
     </style>
     <style name="Oscar.ActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
