@@ -12,7 +12,7 @@
         android:theme="@style/Theme.Oscar">
 
         <activity
-            android:name=".ui.LoginActivity"
+            android:name=".controller.LoginActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -20,10 +20,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".ui.BoasVindasActivity" />
-        <activity android:name=".ui.FilmesActivity" android:label="@string/votar_filme" android:parentActivityName=".ui.BoasVindasActivity" />
-        <activity android:name=".ui.FilmeDetalheActivity" android:label="@string/detalhes" android:parentActivityName=".ui.FilmesActivity" />
-        <activity android:name=".ui.DiretorActivity" android:label="@string/votar_diretor" android:parentActivityName=".ui.BoasVindasActivity" />
-        <activity android:name=".ui.ConfirmarVotoActivity" android:label="@string/confirmar_voto" android:parentActivityName=".ui.BoasVindasActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".controller.BoasVindasActivity" />
+        <activity android:name=".controller.FilmesActivity" android:label="@string/votar_filme" android:parentActivityName=".controller.BoasVindasActivity" />
+        <activity android:name=".controller.FilmeDetalheActivity" android:label="@string/detalhes" android:parentActivityName=".controller.FilmesActivity" />
+        <activity android:name=".controller.DiretorActivity" android:label="@string/votar_diretor" android:parentActivityName=".controller.BoasVindasActivity" />
+        <activity android:name=".controller.ConfirmarVotoActivity" android:label="@string/confirmar_voto" android:parentActivityName=".controller.BoasVindasActivity" android:windowSoftInputMode="adjustResize" />
     </application>
 </manifest>
